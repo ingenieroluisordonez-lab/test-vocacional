@@ -49,7 +49,9 @@ define('MATCH_W_VALORES', 0.15);
 // ---------- Seguridad ----------
 define('CSRF_SECRET', 'cambia-esta-clave-por-una-aleatoria-larga-en-produccion');
 define('RATE_LIMIT_WINDOW', 60);     // segundos
-define('RATE_LIMIT_MAX',    40);     // peticiones por ventana por IP+endpoint
+// 240 req/min por IP+endpoint. Un test puede tener 60 ítems respondidos a
+// 1 por segundo, más un par de recargas accidentales; 40 se quedaba corto.
+define('RATE_LIMIT_MAX',    240);
 
 // ---------- Rutas ----------
 define('BASE_PATH',      __DIR__);
