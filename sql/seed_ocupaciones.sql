@@ -1,11 +1,12 @@
 -- =====================================================================
--- seed_ocupaciones.sql — Catálogo inicial de 155 ocupaciones
--- 45 marcadas como emergentes (flag=1).
+-- seed_ocupaciones.sql — Catálogo inicial de 164 ocupaciones
+-- 60+ marcadas como emergentes (flag=1).
 -- Perfil RIASEC y Big Five normalizado a 0..1.
 -- Basado en el O*NET Interest Profiler (herramienta de exploración de
 -- carreras de O*NET) y adaptado al contexto latinoamericano.
+--
+-- Antes de importar, selecciona la BD en phpMyAdmin (ej. `vocacional_datebase`).
 -- =====================================================================
-USE `test_vocacional`;
 
 INSERT INTO ocupaciones (nombre, descripcion, r, i, a, s, e, c, o_bf, c_bf, e_bf, a_bf, n_bf, nivel_edu, emergente, tendencia) VALUES
 -- -------- REALISTA (R) --------

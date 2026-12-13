@@ -1,11 +1,11 @@
 -- =====================================================================
 -- schema.sql — Test Vocacional Adaptativo (CAT)
 -- MySQL 8+, utf8mb4
+--
+-- En cPanel la base de datos se crea desde el panel (MySQL Databases)
+-- con su prefijo de cuenta, p.ej. `vocacional_datebase`. En phpMyAdmin
+-- selecciona esa BD a la izquierda ANTES de importar este archivo.
 -- =====================================================================
-
-CREATE DATABASE IF NOT EXISTS `test_vocacional`
-  DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
-USE `test_vocacional`;
 
 -- ---------- Tabla: items ----------
 CREATE TABLE IF NOT EXISTS items (

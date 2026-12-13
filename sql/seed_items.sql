@@ -2,8 +2,9 @@
 -- seed_items.sql — Banco inicial de ítems (parámetros IRT provisionales)
 -- 120 RIASEC + 60 Big Five + 12 valores + 48 ramas = 240 ítems
 -- Likert 1..5 ("Totalmente en desacuerdo".."Totalmente de acuerdo")
+--
+-- Antes de importar, selecciona la BD en phpMyAdmin (ej. `vocacional_datebase`).
 -- =====================================================================
-USE `test_vocacional`;
 
 -- Limpiar (solo para re-seeds). En producción comentar estas líneas.
 -- DELETE FROM items;
