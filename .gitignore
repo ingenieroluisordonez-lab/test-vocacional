@@ -1,0 +1,28 @@
+# Logs y archivos temporales
+*.log
+error_log
+*.tmp
+
+# Uploads e informes generados
+/uploads/*
+!/uploads/.gitkeep
+/informes/*
+!/informes/.gitkeep
+
+# Entornos locales
+.env
+.env.local
+config.local.php
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Composer (por si alguien lo añade a futuro)
+/vendor/
+composer.lock
+
+# Caches
+*.cache
